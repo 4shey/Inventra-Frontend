@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --color-brand-dark: #2f4c6b;
+    --color-brand-light: #527394;
+}
+
+:root {
+    --color-primary: #2f4c6b;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Force white text on primary brand buttons for better contrast */
+button[class*="bg-[#2f4c6b]"] {
+    color: white !important;
+}
